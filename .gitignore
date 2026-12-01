@@ -31,5 +31,6 @@ bin/
 ### Mac OS ###
 .DS_Store
 
-/build
-/.gradle
+target/
+.idea/libraries/
+*.iml
